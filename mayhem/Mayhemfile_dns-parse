@@ -1,0 +1,9 @@
+project: savantenvs/sdk-zephyr
+target: dns-parse
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dns-parse/testsuite
+cmds:
+  - cmd: /mayhem/build-mayhem/bin/dns-parse
+    libfuzzer: true
+    timeout: 10

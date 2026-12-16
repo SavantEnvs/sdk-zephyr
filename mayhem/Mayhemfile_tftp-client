@@ -1,0 +1,9 @@
+project: savantenvs/sdk-zephyr
+target: tftp-client
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tftp-client/testsuite
+cmds:
+  - cmd: /mayhem/build-mayhem/bin/tftp-client
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/sdk-zephyr
+target: coap-parse
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/coap-parse/testsuite
+cmds:
+  - cmd: /mayhem/build-mayhem/bin/coap-parse
+    libfuzzer: true
+    timeout: 10

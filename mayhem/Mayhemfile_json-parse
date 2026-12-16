@@ -1,0 +1,9 @@
+project: savantenvs/sdk-zephyr
+target: json-parse
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/json-parse/testsuite
+cmds:
+  - cmd: /mayhem/build-mayhem/bin/json-parse
+    libfuzzer: true
+    timeout: 10
