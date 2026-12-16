@@ -1,0 +1,9 @@
+project: savantenvs/sdk-zephyr
+target: net-ip
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/net-ip/testsuite
+cmds:
+  - cmd: /mayhem/build-mayhem/bin/net-ip
+    libfuzzer: true
+    timeout: 10

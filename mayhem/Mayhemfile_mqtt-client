@@ -1,0 +1,9 @@
+project: savantenvs/sdk-zephyr
+target: mqtt-client
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mqtt-client/testsuite
+cmds:
+  - cmd: /mayhem/build-mayhem/bin/mqtt-client
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/sdk-zephyr
+target: http-parser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/http-parser/testsuite
+cmds:
+  - cmd: /mayhem/build-mayhem/bin/http-parser
+    libfuzzer: true
+    timeout: 10

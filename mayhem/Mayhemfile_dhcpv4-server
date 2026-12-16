@@ -1,0 +1,9 @@
+project: savantenvs/sdk-zephyr
+target: dhcpv4-server
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dhcpv4-server/testsuite
+cmds:
+  - cmd: /mayhem/build-mayhem/bin/dhcpv4-server
+    libfuzzer: true
+    timeout: 10
